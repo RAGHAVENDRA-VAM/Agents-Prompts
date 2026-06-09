@@ -1,0 +1,28 @@
+Create a tf.yml pipeline YAML script (CI/CD workflow file) to save in workflowfiles folder for Below repository details of an Application 
+{
+  "Repo_name":"Shashank-workflow",
+  "config": {
+    "RESOURCE_GROUP": "my-resource-group",
+    "LOCATION": "eastus",
+    "APP_NAME": "vam-shashank-my-web-app",
+    "DEPLOY_TARGET": "webapp",
+    "ENVIRONMENT": "staging",
+    "BRANCH": "main",
+    "ENABLE_SAST": true,
+    "ENABLE_DAST": false,
+    "APP_SERVICE_SKU": "B1"
+  },
+
+ 
+
+  "techstack": {
+    "language": "react",
+    "framework": "react",
+    "buildtool": "npm",
+    "hasDockerfile": true,
+    "hasHelm": false,
+    "hasTerraform": true
+  },
+  "startup_command": "npm start",
+}
+
